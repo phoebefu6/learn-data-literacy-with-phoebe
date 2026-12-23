@@ -3,7 +3,7 @@
 ## Preflight (5 min before)
 - Open courses/01-think-in-data.html, click Projector zoom to 125%.
 - Test the sorter widget once (Apply-along 2): click one right, one wrong - confirm shake + green.
-- Have your own "data inventory" example ready (5 assets from example-company or a past company).
+- Have your own "data inventory" example ready (5 assets from an online shop, such as orders, customers and web visits).
 - Whiteboard marker for the ladder drawing fallback.
 
 ## Run of show
