@@ -10,7 +10,7 @@
 - 0-3 · Welcome. Frame: "Session 6 predicted the future; today we understand the present." Boundary up front: recommendations, search and GenAI are out of scope - future AI literacy course.
 - 3-8 · Part 1 unsupervised + k-means. Walk the four-panel SVG: drop pins, assign, move, repeat. Choosing k = judgment call; segments must be nameable and actionable or they are noise. Hierarchical = one line. RFM × clustering: rules give the grid, clustering finds shapes you did not look for. Tesco Clubcard story.
 - 8-12 · Part 2 sentiment. Recipe: lexicon → bag-of-words + naive bayes. Pipeline SVG: 10,000 reviews → one product decision. Honest limit: sarcasm ("Great, delayed again"). Airline service-recovery story.
-- 12-18 · Part 3 CLV. Workhorse formula SVG: AOV × frequency × margin × lifespan = $288 vs CAC $95 ≈ 3x. Historic vs predictive vs cohort middle. Name-drop BG/NBD + Gamma-Gamma. Harrah's mid-tier locals story - the room's favorite, do not rush it.
+- 12-18 · Part 3 CLV. Workhorse formula SVG: AOV × frequency × margin × lifespan = $288 vs CAC $95 ≈ 3x. Historic vs predictive vs cohort middle. Name-drop BG/NBD + Gamma-Gamma. The weekly-regulars example - do not rush it.
 - 18-28 · Apply-along 1: kmeans widget. Everyone alternates assign/move until converged, then NAMES the three segments (bargain-occasional, frequent-regular, big-basket-rare) and writes one action each.
 - 28-36 · Apply-along 2: clv widget. Baseline read, challenge 1 (CAC $150), challenge 2 (lifespan 4 years), compare end states out loud.
 - 36-40 · Apply-along 3: segment reality check. Same-email test: if every segment gets the same email, you have zero real segments.
